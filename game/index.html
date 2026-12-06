@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lighthouse Keeper's Last Shift</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <canvas id="scene" width="1280" height="720"></canvas>
+    <div id="hotspot-label" class="hidden"></div>
+    <div id="dialogue" class="panel">
+      <div id="speaker">Bram, the Keeper</div>
+      <div id="line">Last shift of the season. The lamp is dark, the logbook waits, and my brass key &mdash; where did I hang it?</div>
+      <div id="hint">Click the lamp, the logbook and the key. Click an inventory item, then another, to try combining them.</div>
+    </div>
+    <div id="inventory" class="panel">
+      <div id="inv-title">Satchel</div>
+      <div id="inv-slots"></div>
+      <div id="objective">Goal: light the great lamp before the fog rolls in.</div>
+    </div>
+    <div id="ending" class="hidden">
+      <div id="ending-card">
+        <h1>The light is lit.</h1>
+        <p id="ending-text">The beam sweeps out over the black water, and somewhere beyond the fog a ship turns for home. Bram hangs up his coat. The last shift is done.</p>
+        <p id="ending-stats"></p>
+        <button id="again" type="button">Play again</button>
+      </div>
+    </div>
+  </div>
+  <script src="src/audio.js"></script>
+  <script src="src/scene.js"></script>
+  <script src="src/dialogue.js"></script>
+  <script src="src/inventory.js"></script>
+  <script src="src/hotspots.js"></script>
+  <script src="src/game.js"></script>
+</body>
+</html>

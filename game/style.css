@@ -1,0 +1,209 @@
+/* The Lighthouse Keeper's Last Shift — painted dusk palette, no web fonts. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #101623;
+  height: 100%;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #f3e8cf;
+}
+
+#stage {
+  position: relative;
+  width: 1280px;
+  height: 720px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #1a2340;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+}
+
+#scene {
+  display: block;
+  width: 1280px;
+  height: 720px;
+  cursor: default;
+}
+
+#scene.hot { cursor: pointer; }
+
+.panel {
+  position: absolute;
+  background: rgba(16, 20, 38, 0.88);
+  border: 1px solid rgba(243, 232, 207, 0.35);
+  border-radius: 10px;
+  backdrop-filter: blur(2px);
+}
+
+#dialogue {
+  left: 24px;
+  right: 24px;
+  bottom: 108px;
+  padding: 10px 20px 10px;
+  min-height: 78px;
+}
+
+#speaker {
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f0b45a;
+  margin-bottom: 5px;
+}
+
+#line {
+  font-size: 19px;
+  line-height: 1.45;
+  font-style: italic;
+}
+
+#hint {
+  margin-top: 7px;
+  font-size: 13px;
+  color: #b9c4d6;
+  font-style: normal;
+}
+
+#inventory {
+  left: 24px;
+  right: 24px;
+  bottom: 12px;
+  height: 80px;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+#inv-title {
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f0b45a;
+  flex: 0 0 auto;
+}
+
+#inv-slots {
+  display: flex;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+
+.inv-slot {
+  width: 62px;
+  height: 62px;
+  border: 1px solid rgba(243, 232, 207, 0.4);
+  border-radius: 8px;
+  background: rgba(243, 232, 207, 0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 2px;
+}
+
+.inv-slot:hover { border-color: #f0b45a; }
+
+.inv-slot.selected {
+  border-color: #ffd97a;
+  box-shadow: 0 0 0 2px #ffd97a inset, 0 0 14px rgba(255, 217, 122, 0.55);
+  background: rgba(255, 217, 122, 0.14);
+}
+
+.inv-slot .glyph {
+  font-size: 26px;
+  line-height: 1;
+}
+
+.inv-slot .name {
+  font-size: 10px;
+  margin-top: 3px;
+  color: #d8d2bd;
+  text-align: center;
+  line-height: 1.1;
+}
+
+.inv-slot.empty {
+  cursor: default;
+  color: rgba(243, 232, 207, 0.25);
+  font-size: 22px;
+}
+
+#objective {
+  margin-left: auto;
+  font-size: 14px;
+  font-style: italic;
+  color: #cfd8e6;
+  text-align: right;
+  max-width: 340px;
+}
+
+#hotspot-label {
+  position: absolute;
+  pointer-events: none;
+  background: rgba(16, 20, 38, 0.92);
+  border: 1px solid #f0b45a;
+  color: #ffd97a;
+  font-size: 14px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  transform: translate(-50%, -130%);
+  white-space: nowrap;
+  z-index: 5;
+}
+
+.hidden { display: none !important; }
+
+#ending {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 12, 26, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+#ending-card {
+  width: 620px;
+  background: rgba(16, 22, 44, 0.96);
+  border: 1px solid #f0b45a;
+  border-radius: 14px;
+  padding: 30px 36px;
+  text-align: center;
+}
+
+#ending-card h1 {
+  margin: 0 0 12px;
+  color: #ffd97a;
+  font-size: 34px;
+  font-weight: normal;
+}
+
+#ending-card p {
+  font-size: 18px;
+  line-height: 1.55;
+  margin: 0 0 14px;
+}
+
+#ending-stats {
+  font-size: 14px !important;
+  color: #b9c4d6;
+}
+
+#again {
+  margin-top: 6px;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  color: #101623;
+  background: #f0b45a;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 26px;
+  cursor: pointer;
+}
+
+#again:hover { background: #ffd97a; }
